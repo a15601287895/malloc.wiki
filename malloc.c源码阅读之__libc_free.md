@@ -1,6 +1,6 @@
 原文作者：[Hcamael](https://0x48.pw/) 
 
-原文链接：https://0x48.pw/2017/08/07/0x37/
+原文地址：https://0x48.pw/2017/08/07/0x37/
 
 学堆的最好方式还是读malloc.c的源码，所以有了这篇文章，目前计划的是分两篇，一篇是读`__libc_free`函数，一篇是读`__libc_malloc`函数，本篇是读`free`函数的源码。之后有空可能还会写`calloc`或者`realloc`
 
@@ -12,7 +12,7 @@ PS: 默认研究64位
 
 首先是我画的总的流程图，顺着流程图来
 
-![](https://img-blog.csdnimg.cn/20190613152253223.png)
+![](https://img-blog.csdnimg.cn/20190616121333833.png)
 
 ## __libc_free(void *mem)
 
